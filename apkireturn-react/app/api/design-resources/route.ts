@@ -10,7 +10,7 @@ interface ResourceEntry {
 
 const REACT_ROOT = process.cwd();
 const WORKSPACE_ROOT = path.resolve(REACT_ROOT, '..');
-const WIREFRAMES_ROOT = path.join(WORKSPACE_ROOT, 'Apkireturn wireframes');
+const WIREFRAMES_ROOT = path.join(WORKSPACE_ROOT, 'apkireturn-designs');
 const BUNDLED_WIREFRAMES_ROOT = path.join(REACT_ROOT, 'design', 'wireframes');
 
 const RESOURCE_ALLOWLIST: Record<string, ResourceEntry> = {
