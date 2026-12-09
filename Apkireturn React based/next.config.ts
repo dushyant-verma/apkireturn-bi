@@ -1,4 +1,3 @@
-import path from 'node:path';
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
@@ -20,11 +19,9 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  output: 'standalone',
-  outputFileTracingRoot: path.join(__dirname, '..'),
   outputFileTracingIncludes: {
     '/api/design-resources': [
-      '../Apkireturn wireframes/**/code.html',
+      './design/wireframes/**/code.html',
       './src/assets/images/**/*',
     ],
   },
