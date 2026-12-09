@@ -50,7 +50,7 @@ const HOMEPAGE_DESIGNS: HomepageDesignCard[] = [
     name: 'Homepage Design 01',
     description:
       'Interactive ApkiReturn homepage featuring live service discovery, ITR filing plans, CA & CFP leadership, and consultation booking.',
-    url: '/',
+    url: '/homepage',
     isInternal: true,
   },
   {
@@ -196,11 +196,11 @@ export default function DesignHubApp() {
           </nav>
 
           <Link
-            href="/"
+            href="/homepage"
             className="inline-flex items-center gap-2 rounded-full bg-deep-navy px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-primary-blue transition-colors shrink-0"
           >
             <Home className="w-4 h-4 text-accent-orange" />
-            <span>Back to Main Website</span>
+            <span>View Main Website</span>
           </Link>
         </div>
       </header>
