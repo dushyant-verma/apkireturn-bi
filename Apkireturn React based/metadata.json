@@ -1,0 +1,6 @@
+{
+  "name": "Lumio",
+  "description": "The Operating System for Modern Work — unify brand strategy, creative intelligence, and on-brand asset generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

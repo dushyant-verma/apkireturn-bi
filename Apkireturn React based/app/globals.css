@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  /* Official ApkiReturn Brand Palette */
+  --color-deep-navy: #0B2142;
+  --color-primary-blue: #123B70;
+  --color-secondary-blue: #1769AA;
+  --color-light-blue: #EAF3FC;
+  --color-page-bg: #F7F9FC;
+  --color-panel-bg: #EAF3FC;
+  --color-soft-card: #E3EDF8;
+  --color-soft-card-2: #F0F5FB;
+  --color-accent-orange: #F16A3A;
+  --color-ink: #182536;
+  --color-muted-ink: #64748B;
+  --color-muted-light: #94A3B8;
+  --color-line: #DCE5F0;
+  --color-white-card: #FFFFFF;
+
+  /* Global Urbanist Typography System */
+  --font-display: var(--font-urbanist), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: var(--font-urbanist), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-urbanist), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F7F9FC;
+  font-family: var(--font-urbanist), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background-color: #F7F9FC;
+  color: #182536;
+  font-family: var(--font-urbanist), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ar-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-ar-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ar-marquee {
+    animation: none;
+  }
+}
